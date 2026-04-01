@@ -1,0 +1,118 @@
+.site-footer {
+  background: linear-gradient(180deg, #14161a 0%, #0b0d10 100%);
+  color: var(--text-light);
+  padding-top: 0;
+}
+
+.footer-main img {
+  width: 190px;
+  max-width: 74%;
+  height: auto;
+}
+
+.footer-contact {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.9;
+  opacity: 0.95;
+}
+
+.footer-contact a {
+  color: var(--text-light);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.footer-contact a:hover {
+  opacity: 1;
+}
+
+.footer-certifications {
+  background: #181818 url('https://online.uees.edu.ec/carreras-online-ecuador/images/banner-certificaciones-uees.jpg') center top no-repeat;
+  background-size: cover;
+}
+
+.footer-certifications .shell {
+  max-width: none;
+  margin: auto;
+  text-align: center;
+  padding: 36px 20px 36px clamp(240px, 22vw, 340px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  overflow-x: hidden;
+  gap: 22px;
+}
+
+.footer-brand-panel {
+  flex: 0 0 auto;
+  min-width: 300px;
+  order: 99;
+  padding-left: 12px;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  margin-left: 50px;
+  text-align: left;
+}
+
+.footer-certifications img {
+  width: 175px;
+  max-width: 42vw;
+  height: auto;
+  flex: 0 0 auto;
+}
+
+.footer-certifications .shell>img:first-of-type {
+  margin-left: 80px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  min-height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: rgba(246, 247, 251, 0.82);
+}
+
+.footer-bottom .shell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .footer-certifications .shell {
+    padding-left: clamp(140px, 14vw, 220px);
+  }
+
+  .footer-certifications .shell>img:first-of-type {
+    margin-left: 12px;
+  }
+}
+
+@media (max-width: 520px) {
+  .footer-certifications .shell {
+    padding-left: 20px;
+  }
+
+  .footer-certifications .shell>img:first-of-type {
+    margin-left: 0;
+  }
+
+  .footer-certifications .shell {
+    padding: 28px 12px;
+    gap: 14px;
+  }
+
+  .footer-bottom {
+    justify-content: center;
+    text-align: center;
+    padding: 10px 0 14px;
+  }
+}

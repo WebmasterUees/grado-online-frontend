@@ -1,0 +1,136 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.contact-section {
+  --career-bg: linear-gradient(140deg, #2f3b63 0%, #131a31 100%);
+  position: relative;
+  overflow: hidden;
+  padding: 60px 14px;
+  background: var(--career-bg);
+}
+
+.contact-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 12% 22%, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0) 46%);
+}
+
+.contact-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, rgba(9, 14, 28, 0.24), rgba(9, 14, 28, 0.52));
+}
+
+.contact-section .shell {
+  position: relative;
+  z-index: 1;
+}
+
+.shell--form-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  gap: clamp(16px, 2.8vw, 34px);
+  align-items: start;
+}
+
+.selected-program-panel {
+  position: sticky;
+  top: 90px;
+}
+
+.selected-program-card {
+  --selected-bg: linear-gradient(140deg, #374a9f 0%, #1d2a5f 58%, #0f162e 100%);
+  min-height: 420px;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: var(--selected-bg);
+  box-shadow: 0 18px 36px rgba(11, 21, 44, 0.28);
+  color: #fff;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.selected-program-tag {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 7px 12px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #111317;
+  text-transform: uppercase;
+  letter-spacing: 0.45px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.selected-program-card h3 {
+  margin: 0;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1;
+  letter-spacing: 0.35px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.selected-program-card p {
+  margin: 0;
+  color: rgba(248, 250, 255, 0.92);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.selected-program-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.selected-program-actions a,
+.selected-program-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 10px 14px;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  color: #fff;
+  background: rgba(10, 14, 28, 0.42);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.form-panel {
+  display: flex;
+  justify-content: center;
+}
+
+.form-panel .contact-form {
+  box-shadow: 0 22px 42px rgba(14, 22, 42, 0.22);
+}
+
+@media (max-width: 768px) {
+  .shell--form-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .selected-program-panel {
+    position: static;
+  }
+
+  .selected-program-card {
+    min-height: auto;
+  }
+
+}

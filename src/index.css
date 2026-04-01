@@ -1,0 +1,45 @@
+:root {
+  --brand-black: #0a0a0c;
+  --brand-charcoal: #16181d;
+  --brand-gray: #ececef;
+  --brand-white: #ffffff;
+  --brand-gold: #d3aa53;
+  --text-dark: #131519;
+  --text-light: #f6f7fb;
+  --muted: #666a73;
+  --card-radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #f2f2f4 0%, #e9eaee 100%);
+  color: var(--text-dark);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.shell {
+  width: min(1240px, calc(100% - 28px));
+  margin: 0 auto;
+  padding: 0 14px;
+}

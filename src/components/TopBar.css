@@ -1,0 +1,83 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(6, 6, 8, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.topbar-inner {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  color: var(--brand-white);
+  font-size: 13px;
+  letter-spacing: 0.2px;
+}
+
+.contact,
+.quick-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.contact a,
+.quick-links a {
+  opacity: 0.86;
+  transition: opacity 0.2s ease;
+}
+
+.contact a:hover,
+.quick-links a:hover {
+  opacity: 1;
+}
+
+.contact i {
+  margin-right: 6px;
+}
+
+.wa-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--brand-white);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.wa-button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.wa-button:focus-visible,
+.contact a:focus-visible,
+.quick-links a:focus-visible {
+  outline: 2px solid var(--brand-gold);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .topbar-inner {
+    flex-direction: column;
+    min-height: auto;
+    padding: 12px 0;
+  }
+
+  .contact,
+  .quick-links {
+    gap: 12px;
+  }
+}

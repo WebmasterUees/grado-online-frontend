@@ -1,0 +1,135 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 76vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #000;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(96deg, rgba(0, 0, 0, 0.86) 12%, rgba(0, 0, 0, 0.3) 58%, rgba(0, 0, 0, 0.76) 100%),
+    var(--hero-bg-image) center center / cover no-repeat;
+  z-index: -2;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.18) 0%, rgba(0, 0, 0, 0.7) 100%);
+  z-index: -1;
+}
+
+.hero-content {
+  width: min(1240px, calc(100% - 28px));
+  display: grid;
+  grid-template-columns: minmax(280px, 650px) minmax(240px, 1fr);
+  align-items: end;
+  gap: 32px;
+  padding: 66px 0 60px;
+  color: var(--text-light);
+}
+
+.hero-mark {
+  max-width: 250px;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(56px, 8.4vw, 118px);
+  letter-spacing: 0.8px;
+  line-height: 0.9;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.hero p {
+  margin: 10px 0 0;
+  font-size: clamp(18px, 2.1vw, 42px);
+  letter-spacing: 7px;
+  text-transform: uppercase;
+  opacity: 0.95;
+}
+
+.hero-badges {
+  border-left: 2px solid rgba(255, 255, 255, 0.2);
+  padding-left: 18px;
+  display: grid;
+  gap: 9px;
+  align-content: end;
+}
+
+.hero-badge {
+  border-radius: 3px;
+  background: rgba(10, 10, 12, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.17);
+  padding: 10px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.45px;
+  text-transform: uppercase;
+}
+
+.banner-wrap {
+  margin-top: 24px;
+  margin-bottom: 18px;
+}
+
+.equiv-card {
+  display: block;
+  border-radius: 0;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.08);
+  max-width: 100%;
+  height: auto;
+}
+
+.d-mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 68vh;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+    align-items: start;
+    padding: 44px 0 40px;
+  }
+
+  .hero-badges {
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-left: 0;
+    padding-top: 14px;
+    grid-template-columns: 1fr;
+  }
+
+  .d-desktop {
+    display: none;
+  }
+
+  .d-mobile {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero,
+  .hero * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
